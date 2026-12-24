@@ -913,6 +913,60 @@ function addTrentPhotoRoof(group, perimeter, height, inside) {
   }
 }
 
+// PMB entrance proportions follow assets/photos/pmb.jpg; dimensions are estimated.
+function addPmbPhotoEntrance(poly) {
+  const center = centroid(poly.p);
+  let edge = null;
+  for (let i = 0; i < poly.p.length; i++) {
+    const a = poly.p[i], b = poly.p[(i + 1) % poly.p.length];
+    const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (length < 20) continue;
+    const mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2;
+    let nx = -(b[1] - a[1]) / length, nz = (b[0] - a[0]) / length;
+    if (pointInPoly(mx + nx * 0.3, mz + nz * 0.3, poly.p)) { nx = -nx; nz = -nz; }
+    const score = nx * (-45.2 - center[0]) + nz * (-209.9 - center[1]);
+    if (!edge || score > edge.score) edge = {mx, mz, nx, nz, length, score};
+  }
+  if (!edge) { addEntrance(poly); return; }
+  const group = new THREE.Group();
+  group.name = 'PMB photo entrance';
+  group.position.set(edge.mx, 0, edge.mz);
+  group.rotation.y = Math.atan2(edge.nx, edge.nz);
+  const width = Math.min(28, edge.length - 3), height = Math.min(17.8, poly.h - 1);
+  const stone = new THREE.MeshStandardMaterial({color: 0xb9b6a5, roughness: 0.86});
+  const metal = new THREE.MeshStandardMaterial({color: 0x283c43, roughness: 0.48, metalness: 0.3});
+  const glass = new THREE.MeshStandardMaterial({color: 0x476773, roughness: 0.23, metalness: 0.3});
+  const masonry = [], frames = [];
+  const box = (list, x, y, z, w, h, d) => list.push({x, y, z, w, h, d});
+  // Facade relief stays close to the calibrated footprint edge.
+  box(masonry, 0, 0.16, -0.27, width, 0.2, 0.54);
+  box(masonry, 0, height - 0.5, -0.26, width, 0.5, 0.56);
+  const bay = width / 5;
+  for (let i = 0; i <= 5; i++) {
+    box(masonry, -width / 2 + i * bay, 0.36, -0.24, 0.48, height - 0.86, 0.72);
+  }
+  const glazing = new THREE.Mesh(new THREE.PlaneGeometry(width - 0.2, height - 0.85), glass);
+  glazing.position.set(0, (height - 0.85) / 2 + 0.36, 0.025); group.add(glazing);
+  for (let i = 0; i <= 20; i++) {
+    box(frames, -width / 2 + i * width / 20, 0.36, 0.045, 0.065, height - 0.86, 0.08);
+  }
+  for (let i = 0; i <= 12; i++) {
+    box(frames, 0, 0.36 + i * (height - 0.86) / 12, 0.045, width, 0.065, 0.08);
+  }
+  // The stone transom and darker door frames identify the central entrance.
+  box(masonry, 0, 4.8, -0.1, bay * 2, 0.32, 0.36);
+  for (const x of [-bay, 0, bay]) box(frames, x, 0.36, 0.09, 0.11, 4.44, 0.11);
+  for (const x of [-0.2, 0.2]) box(frames, x, 1.15, 0.18, 0.045, 0.55, 0.08);
+  for (const [specs, material, name] of [[masonry, stone, 'PMB stone piers'], [frames, metal, 'PMB glazing mullions']]) {
+    const mesh = new THREE.Mesh(boxesGeometry(specs), material);
+    mesh.name = name; mesh.castShadow = mesh.receiveShadow = true; group.add(mesh);
+  }
+  buildingGroup.add(group);
+  ENTRANCES.push([edge.mx + edge.nx * 4, edge.mz + edge.nz * 4]);
+  window.pmbRefinement = {building: 2, reference: 'assets/photos/pmb.jpg', measured: false,
+    bays: 5, width, height, addedDrawCalls: 3, center: [edge.mx, edge.mz], normal: [edge.nx, edge.nz]};
+}
+
 const STYLES = {
   trent:   { wall: 0xcbc8b7, band: 0xa5a28d, trim: 0xdfe0d0, glass: 0x1e262a, bays: 1, module: 4.6, storey: 4.8, green: false, base: 0xb6b19f, roof: 0x85847b },
   ieb:     { wall: 0xc9d2d3, band: 0x2b3a41, trim: 0xd7dedb, glass: 0x345868, bays: 3, module: 4.8, storey: 4.6, green: false, base: 0x607e89, roof: 0x888d86 },
@@ -1571,7 +1625,8 @@ function addBuilding(poly) {
     DEFERRED_FRONTS.push({ p: poly, kind: 'dorm' });
     return;
   }
-  if (poly.n === 6) addLibraryEntrance(poly);
+  if (poly.n === 2) addPmbPhotoEntrance(poly);
+  else if (poly.n === 6) addLibraryEntrance(poly);
   else if (poly.s !== 'trent') addEntrance(poly);
 }
 

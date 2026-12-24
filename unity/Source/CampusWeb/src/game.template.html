@@ -1518,7 +1518,8 @@ function addBuilding(poly) {
     DEFERRED_FRONTS.push({ p: poly, kind: 'dorm' });
     return;
   }
-  if (poly.n === 6) addLibraryEntrance(poly);
+  if (poly.n === 2) addPmbPhotoEntrance(poly);
+  else if (poly.n === 6) addLibraryEntrance(poly);
   else if (poly.s !== 'trent') addEntrance(poly);
 }
 

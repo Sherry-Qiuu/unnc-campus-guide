@@ -1,6 +1,6 @@
 {
-  "meshes": 12485,
-  "triangles": 400231,
+  "meshes": 12484,
+  "triangles": 401061,
   "groups": [
     "Props_2_3",
     "Building_01",
@@ -186,7 +186,7 @@
     "Props_5_1",
     "Props_5_2"
   ],
-  "bytes": 58090652,
+  "bytes": 58128568,
   "world": {
     "w": 732.5,
     "h": 798.2,
