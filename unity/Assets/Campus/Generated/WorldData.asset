@@ -1,0 +1,196 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d98cc4e03a256b42acad8642b118cf8, type: 3}
+  m_Name: WorldData
+  m_EditorClassIdentifier: 
+  width: 732.5
+  depth: 798.2
+  spawn: {x: 280, y: 0.12, z: -270}
+  map: {fileID: 2800000, guid: f2baf28f6ebc91a49b980a7fcc3d1b94, type: 3}
+  waterMask: {fileID: 2800000, guid: 09b0a27505781e54cbf9b9df2d1b842a, type: 3}
+  landmarks:
+  - id: 1
+    zh: "\u884C\u653F\u697C"
+    en: Trent Building (TRENT)
+    x: -180.49
+    z: -247.56
+  - id: 2
+    zh: "\u7406\u5DE5\u697C"
+    en: The Sir Peter Mansfield Building (PMB)
+    x: -121.78
+    z: -22.85
+  - id: 3
+    zh: "\u6768\u798F\u5BB6\u697C"
+    en: YANG Fujia Building
+    x: -56.24
+    z: -77.53
+  - id: 4
+    zh: "\u601D\u6E90\u62A5\u544A\u5385"
+    en: Auditorium
+    x: -14.04
+    z: -100.13
+  - id: 5
+    zh: "\u5B66\u751F\u670D\u52A1\u697C"
+    en: The Portland Building (PB)
+    x: 22.35
+    z: -131.54
+  - id: 6
+    zh: "\u674E\u8FBE\u4E09\u53F6\u8000\u73CD\u4F09\u4FEA\u674E\u672C\u4FCA\u56FE\u4E66\u9986"
+    en: Li Dak Sum Yip Yio Chin Kenneth Li Library
+    x: 84.52
+    z: -221.15
+  - id: 7
+    zh: "\u6559\u5E08\u5BBE\u9986"
+    en: Staff Hotel
+    x: 145.17
+    z: -324.83
+  - id: 8
+    zh: "\u5B66\u751F\u9910\u5385"
+    en: Student Canteen
+    x: 251.17
+    z: -305.99
+  - id: 9
+    zh: "\u522B\u5885"
+    en: Villas
+    x: 162.51
+    z: -252.04
+  - id: 12
+    zh: "\u5B66\u751F\u5BBF\u820D"
+    en: Student Residences
+    x: 278.81
+    z: -214.01
+  - id: 21
+    zh: "\u4F53\u80B2\u9986"
+    en: Sir Colin Campbell Building (Sports Centre)
+    x: 231.09
+    z: 163.83
+  - id: 23
+    zh: "\u5BBF\u820D\u697C"
+    en: Residence
+    x: 309.81
+    z: 69.5
+  - id: 24
+    zh: "\u65B0\u6559\u5B66\u697C"
+    en: The Lord Dearing Building (DB)
+    x: -113.14
+    z: 120.44
+  - id: 25
+    zh: "\u65B0\u62A5\u544A\u5385"
+    en: D.H. Lawrence Auditorium
+    x: 1.37
+    z: 75.46
+  - id: 26
+    zh: "\u65B0\u56FD\u9645\u4F1A\u8BAE\u4E2D\u5FC3"
+    en: New International Conference Centre
+    x: 24.58
+    z: 110.75
+  - id: 28
+    zh: "\u6559\u5E08\u516C\u5BD3"
+    en: Staff Apartments
+    x: 54.1
+    z: -381.91
+  - id: 29
+    zh: "\u6D77\u6D0B\u7ECF\u6D4E\u7814\u7A76\u9662"
+    en: Greenaway Building
+    x: -233.97
+    z: 18.49
+  - id: 30
+    zh: "\u56FD\u9645\u521B\u65B0\u521B\u4E1A\u5927\u697C"
+    en: Innovation and Enterprise Building
+    x: -193.8
+    z: 175.76
+  - id: 35
+    zh: "\u56FD\u9645\u4F1A\u8BAE\u4E2D\u5FC3"
+    en: International Conference Centre
+    x: 24.73
+    z: -352.95
+  - id: 10
+    zh: "\u5B66\u751F\u5BBF\u820D 10"
+    en: Student Residences 10
+    x: 194.51
+    z: -276.26
+  - id: 11
+    zh: "\u5B66\u751F\u5BBF\u820D 11"
+    en: Student Residences 11
+    x: 321.76
+    z: -287.26
+  - id: 13
+    zh: "\u5B66\u751F\u5BBF\u820D 13"
+    en: Student Residences 13
+    x: 394.65
+    z: -280.76
+  - id: 14
+    zh: "\u5B66\u751F\u5BBF\u820D 14"
+    en: Student Residences 14
+    x: 381.63
+    z: -228.2
+  - id: 15
+    zh: "\u5B66\u751F\u5BBF\u820D 15"
+    en: Student Residences 15
+    x: 368.24
+    z: -175.64
+  - id: 16
+    zh: "\u5B66\u751F\u5BBF\u820D 16"
+    en: Student Residences 16
+    x: 257.3
+    z: -136.28
+  - id: 17
+    zh: "\u5B66\u751F\u5BBF\u820D 17"
+    en: Student Residences 17
+    x: 245.22
+    z: -88.99
+  - id: 18
+    zh: "\u5B66\u751F\u5BBF\u820D 18"
+    en: Student Residences 18
+    x: 232.14
+    z: -35.06
+  - id: 19
+    zh: "\u5B66\u751F\u5BBF\u820D 19"
+    en: Student Residences 19
+    x: 347.68
+    z: -117.7
+  - id: 20
+    zh: "\u5B66\u751F\u5BBF\u820D 20"
+    en: Student Residences 20
+    x: 336.99
+    z: -65.55
+  - id: 22
+    zh: "\u5B66\u751F\u5BBF\u820D 22"
+    en: Student Residences 22
+    x: 323.92
+    z: -12.54
+  bridges:
+  - points:
+    - {x: 221.4, y: 65.1}
+    - {x: 200.2, y: 69.4}
+    - {x: 198.9, y: 62.5}
+    - {x: 220.1, y: 58.2}
+  - points:
+    - {x: 80.4, y: 50.8}
+    - {x: 72.3, y: 70.8}
+    - {x: 65.9, y: 68.2}
+    - {x: 74, y: 48.2}
+  - points:
+    - {x: -64.9, y: -301.6}
+    - {x: -83.4, y: -312.8}
+    - {x: -79.8, y: -318.8}
+    - {x: -61.3, y: -307.6}
+  - points:
+    - {x: -122.1, y: -258.6}
+    - {x: -133.2, y: -277.1}
+    - {x: -127.2, y: -280.8}
+    - {x: -116.1, y: -262.3}
+  - points:
+    - {x: -150.9, y: -239.3}
+    - {x: -141.3, y: -220}
+    - {x: -147.6, y: -216.9}
+    - {x: -157.2, y: -236.2}
