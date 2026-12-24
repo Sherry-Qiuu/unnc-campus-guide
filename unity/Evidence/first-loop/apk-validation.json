@@ -1,0 +1,17 @@
+{
+  "apk": "UNNC-Guide-Quest2.apk",
+  "bytes": 48731621,
+  "versionName": "0.4.0",
+  "versionCode": 4,
+  "sha256": "d95eea9939f4e12e621a67c98bd08b1d79d323d66af387ce90873a14bdca2143",
+  "nativeArchitecture": "arm64-v8a",
+  "openXrLibrariesPresent": true,
+  "vrManifestPassed": true,
+  "sceneFiles": [
+    "assets/bin/Data/globalgamemanagers",
+    "assets/bin/Data/level0"
+  ],
+  "storySceneValidated": true,
+  "headsetInstalled": false,
+  "headsetTested": false
+}

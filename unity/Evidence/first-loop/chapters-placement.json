@@ -1,0 +1,81 @@
+{
+    "kitchen": {
+        "x": -251.1699981689453,
+        "y": 0.10000000149011612,
+        "z": -273.989990234375
+    },
+    "classroom": {
+        "x": 155.64073181152345,
+        "y": 0.10000000149011612,
+        "z": 109.05196380615235
+    },
+    "lab": {
+        "x": 133.1680450439453,
+        "y": 0.10000000149011612,
+        "z": -65.35073852539063
+    },
+    "shop": {
+        "x": -278.80999755859377,
+        "y": 0.10000000149011612,
+        "z": -170.00999450683595
+    },
+    "finaleTable": {
+        "x": 274.4806213378906,
+        "y": 5.898109285045264e-14,
+        "z": -264.6272277832031
+    },
+    "candidateA": {
+        "x": -128.51998901367188,
+        "y": 0.10000000149011612,
+        "z": -221.14999389648438
+    },
+    "candidateC": {
+        "x": -22.350000381469728,
+        "y": 0.10000000149011612,
+        "z": -73.53999328613281
+    },
+    "standpoints": [
+        {
+            "name": "B1",
+            "position": {
+                "x": 279.5056457519531,
+                "y": 6.06127629099347e-14,
+                "z": -271.9756164550781
+            },
+            "facadeVisible": 0.9333333373069763,
+            "waterSamples": 170,
+            "distanceToTrent": 69.65355682373047,
+            "score": 2.866666793823242
+        },
+        {
+            "name": "B2",
+            "position": {
+                "x": 278.97076416015627,
+                "y": 5.904717497286563e-14,
+                "z": -264.9248046875
+            },
+            "facadeVisible": 0.9333333373069763,
+            "waterSamples": 166,
+            "distanceToTrent": 63.43800354003906,
+            "score": 2.866666793823242
+        },
+        {
+            "name": "B3",
+            "position": {
+                "x": 280.4314880371094,
+                "y": 5.75109418096166e-14,
+                "z": -258.0062561035156
+            },
+            "facadeVisible": 0.9333333373069763,
+            "waterSamples": 163,
+            "distanceToTrent": 58.76813507080078,
+            "score": 2.866666793823242
+        }
+    ],
+    "candidatesTested": 23,
+    "photoViewVerified": true,
+    "photoViewRule": "B2 is the lakeside spot near TRENT whose eye-level view sees the most of the TRENT facade (line of sight against the campus colliders) with water in frame. B1/B3 are nearby distractors.",
+    "shopNote": "High Street has no numbered landmark; the shop sits near Student Residences 12 and needs checking against the campus map.",
+    "realWorldNote": "Checked against the 3D campus model only, not against site photos or the paper map. Compare Evidence/finale-check before treating B2 as real.",
+    "headsetTested": false
+}

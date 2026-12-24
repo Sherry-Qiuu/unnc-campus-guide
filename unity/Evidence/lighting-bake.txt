@@ -1,0 +1,3 @@
+success=True
+staticRenderers=60
+lightmaps=1
