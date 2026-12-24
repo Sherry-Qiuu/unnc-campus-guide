@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "refinedBuildings": [
+    1,
+    30
+  ],
+  "sourceCenter": {
+    "x": -179.0145476365141,
+    "y": 0,
+    "z": -275.9985357330963
+  },
+  "sourceAxis": {
+    "x": 0.7328021654794089,
+    "y": 0,
+    "z": -0.6804417581752968
+  },
+  "sourceNormal": {
+    "x": -0.6804417581752968,
+    "y": 0,
+    "z": -0.7328021654794089
+  },
+  "passageWidth": 7.2,
+  "interiorReferencesUsed": false,
+  "referenceFiles": [
+    "photos/trent_lake.jpg",
+    "photos/trent_front.jpg",
+    "ref/en_50.jpg",
+    "ref/teach_21.jpg",
+    "ref/en_51.jpg",
+    "ref/canteen_16.jpg",
+    "photos/ieb.jpg"
+  ],
+  "excludedFiles": [
+    "ref/en_18.jpg",
+    "ref/dorm_72.jpg"
+  ],
+  "dimensionsMeasured": false
+}
