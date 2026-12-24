@@ -1,0 +1,16 @@
+{
+    "playerFound": true,
+    "mapOpened": true,
+    "mapClosed": true,
+    "menuOpened": true,
+    "menuClosed": true,
+    "spawnIsDry": true,
+    "groundCollision": true,
+    "buildingCollision": true,
+    "landmarks": 30,
+    "totalRenderers": 1310,
+    "enabledRenderersInView": 39,
+    "screenshot": "E:\\UNNC_Y1_FAM\\NAA\\VR\\Codex\\unnc-campus-vr\\Evidence\\desktop-runtime.png",
+    "headsetTested": false,
+    "runtimeErrors": 0
+}
