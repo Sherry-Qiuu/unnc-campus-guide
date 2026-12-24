@@ -1,0 +1,3604 @@
+{
+  "results": [
+    {
+      "name": "before-trent-lake",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              1.2246467991473532e-16,
+              0,
+              -1
+            ],
+            "position": [
+              0,
+              35,
+              -4.98
+            ]
+          },
+          {
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "position": [
+              0,
+              35,
+              4.98
+            ]
+          },
+          {
+            "normal": [
+              -1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              -4.98,
+              35,
+              0
+            ]
+          },
+          {
+            "normal": [
+              1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              4.98,
+              35,
+              0
+            ]
+          }
+        ],
+        "renderer": {
+          "frame": 117,
+          "calls": 3941,
+          "triangles": 459011,
+          "points": 0,
+          "lines": 410
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "after-trent-lake",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              -0.6804417581752966,
+              0,
+              -0.7328021654794091
+            ],
+            "position": [
+              -181.41310483408202,
+              29.8,
+              -278.5816633664112
+            ]
+          },
+          {
+            "normal": [
+              0.6804417581752967,
+              0,
+              0.732802165479409
+            ],
+            "position": [
+              -176.61599043894617,
+              29.8,
+              -273.41540809978136
+            ]
+          },
+          {
+            "normal": [
+              -0.7328021654794087,
+              0,
+              0.6804417581752968
+            ],
+            "position": [
+              -181.597675269829,
+              29.8,
+              -273.59997853552835
+            ]
+          },
+          {
+            "normal": [
+              0.732802165479409,
+              0,
+              -0.6804417581752967
+            ],
+            "position": [
+              -176.43142000319918,
+              29.8,
+              -278.3970929306642
+            ]
+          }
+        ],
+        "photoRefinement": {
+          "trentHeight": 14.4,
+          "ieb": true
+        },
+        "renderer": {
+          "frame": 305,
+          "calls": 4177,
+          "triangles": 462977,
+          "points": 0,
+          "lines": 410
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "before-trent-park",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              1.2246467991473532e-16,
+              0,
+              -1
+            ],
+            "position": [
+              0,
+              35,
+              -4.98
+            ]
+          },
+          {
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "position": [
+              0,
+              35,
+              4.98
+            ]
+          },
+          {
+            "normal": [
+              -1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              -4.98,
+              35,
+              0
+            ]
+          },
+          {
+            "normal": [
+              1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              4.98,
+              35,
+              0
+            ]
+          }
+        ],
+        "renderer": {
+          "frame": 352,
+          "calls": 135,
+          "triangles": 354174,
+          "points": 0,
+          "lines": 0
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "after-trent-park",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              -0.6804417581752966,
+              0,
+              -0.7328021654794091
+            ],
+            "position": [
+              -181.41310483408202,
+              29.8,
+              -278.5816633664112
+            ]
+          },
+          {
+            "normal": [
+              0.6804417581752967,
+              0,
+              0.732802165479409
+            ],
+            "position": [
+              -176.61599043894617,
+              29.8,
+              -273.41540809978136
+            ]
+          },
+          {
+            "normal": [
+              -0.7328021654794087,
+              0,
+              0.6804417581752968
+            ],
+            "position": [
+              -181.597675269829,
+              29.8,
+              -273.59997853552835
+            ]
+          },
+          {
+            "normal": [
+              0.732802165479409,
+              0,
+              -0.6804417581752967
+            ],
+            "position": [
+              -176.43142000319918,
+              29.8,
+              -278.3970929306642
+            ]
+          }
+        ],
+        "photoRefinement": {
+          "trentHeight": 14.4,
+          "ieb": true
+        },
+        "renderer": {
+          "frame": 305,
+          "calls": 214,
+          "triangles": 356464,
+          "points": 0,
+          "lines": 0
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "before-ieb",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              1.2246467991473532e-16,
+              0,
+              -1
+            ],
+            "position": [
+              0,
+              35,
+              -4.98
+            ]
+          },
+          {
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "position": [
+              0,
+              35,
+              4.98
+            ]
+          },
+          {
+            "normal": [
+              -1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              -4.98,
+              35,
+              0
+            ]
+          },
+          {
+            "normal": [
+              1,
+              0,
+              2.220446049250313e-16
+            ],
+            "position": [
+              4.98,
+              35,
+              0
+            ]
+          }
+        ],
+        "renderer": {
+          "frame": 66,
+          "calls": 3840,
+          "triangles": 457863,
+          "points": 0,
+          "lines": 410
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "after-ieb",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              -0.6804417581752966,
+              0,
+              -0.7328021654794091
+            ],
+            "position": [
+              -181.41310483408202,
+              29.8,
+              -278.5816633664112
+            ]
+          },
+          {
+            "normal": [
+              0.6804417581752967,
+              0,
+              0.732802165479409
+            ],
+            "position": [
+              -176.61599043894617,
+              29.8,
+              -273.41540809978136
+            ]
+          },
+          {
+            "normal": [
+              -0.7328021654794087,
+              0,
+              0.6804417581752968
+            ],
+            "position": [
+              -181.597675269829,
+              29.8,
+              -273.59997853552835
+            ]
+          },
+          {
+            "normal": [
+              0.732802165479409,
+              0,
+              -0.6804417581752967
+            ],
+            "position": [
+              -176.43142000319918,
+              29.8,
+              -278.3970929306642
+            ]
+          }
+        ],
+        "photoRefinement": {
+          "trentHeight": 14.4,
+          "ieb": true
+        },
+        "renderer": {
+          "frame": 66,
+          "calls": 4101,
+          "triangles": 460567,
+          "points": 0,
+          "lines": 410
+        },
+        "libraryColonnade": true
+      }
+    },
+    {
+      "name": "after-overview",
+      "title": "宁诺一天 · UNNC One Day | spots 13",
+      "ready": true,
+      "data": {
+        "trent": {
+          "x": -179.0145476365141,
+          "z": -275.9985357330963,
+          "nx": -0.6804417581752968,
+          "nz": -0.7328021654794089
+        },
+        "marks": [
+          {
+            "id": 1,
+            "en": "Trent Building (TRENT)",
+            "zh": "行政楼",
+            "x": -180.49,
+            "z": -247.56,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 2,
+            "en": "The Sir Peter Mansfield Building (PMB)",
+            "zh": "理工楼",
+            "x": -121.78,
+            "z": -22.85,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 3,
+            "en": "YANG Fujia Building",
+            "zh": "杨福家楼",
+            "x": -56.24,
+            "z": -77.53,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 4,
+            "en": "Auditorium",
+            "zh": "思源报告厅",
+            "x": -14.04,
+            "z": -100.13,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 5,
+            "en": "The Portland Building (PB)",
+            "zh": "学生服务楼",
+            "x": 22.35,
+            "z": -131.54,
+            "st": 3,
+            "style": "brick",
+            "h": 13.9
+          },
+          {
+            "id": 6,
+            "en": "Li Dak Sum Yip Yio Chin Kenneth Li Library",
+            "zh": "李达三叶耀珍伉俪李本俊图书馆",
+            "x": 84.52,
+            "z": -221.15,
+            "st": 4,
+            "style": "library",
+            "h": 18
+          },
+          {
+            "id": 7,
+            "en": "Staff Hotel",
+            "zh": "教师宾馆",
+            "x": 145.17,
+            "z": -324.83,
+            "st": 4,
+            "style": "hotel",
+            "h": 18
+          },
+          {
+            "id": 8,
+            "en": "Student Canteen",
+            "zh": "学生餐厅",
+            "x": 251.17,
+            "z": -305.99,
+            "st": 2,
+            "style": "hall",
+            "h": 9.8
+          },
+          {
+            "id": 9,
+            "en": "Villas",
+            "zh": "别墅",
+            "x": 162.51,
+            "z": -252.04,
+            "st": 3,
+            "style": "house",
+            "h": 13.9
+          },
+          {
+            "id": 12,
+            "en": "Student Residences",
+            "zh": "学生宿舍",
+            "x": 278.81,
+            "z": -214.01,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 21,
+            "en": "Sir Colin Campbell Building (Sports Centre)",
+            "zh": "体育馆",
+            "x": 231.09,
+            "z": 163.83,
+            "st": 3,
+            "style": "arena",
+            "h": 13.9
+          },
+          {
+            "id": 23,
+            "en": "Residence",
+            "zh": "宿舍楼",
+            "x": 309.81,
+            "z": 69.5,
+            "st": 5,
+            "style": "dorm",
+            "h": 22.1
+          },
+          {
+            "id": 24,
+            "en": "The Lord Dearing Building (DB)",
+            "zh": "新教学楼",
+            "x": -113.14,
+            "z": 120.44,
+            "st": 4,
+            "style": "lab",
+            "h": 18
+          },
+          {
+            "id": 25,
+            "en": "D.H. Lawrence Auditorium",
+            "zh": "新报告厅",
+            "x": 1.37,
+            "z": 75.46,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 26,
+            "en": "New International Conference Centre",
+            "zh": "新国际会议中心",
+            "x": 24.58,
+            "z": 110.75,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 28,
+            "en": "Staff Apartments",
+            "zh": "教师公寓",
+            "x": 54.1,
+            "z": -381.91,
+            "st": 6,
+            "style": "dorm",
+            "h": 26.2
+          },
+          {
+            "id": 29,
+            "en": "Greenaway Building",
+            "zh": "海洋经济研究院",
+            "x": -233.97,
+            "z": 18.49,
+            "st": 4,
+            "style": "portico",
+            "h": 18
+          },
+          {
+            "id": 30,
+            "en": "Innovation and Enterprise Building",
+            "zh": "国际创新创业大楼",
+            "x": -193.8,
+            "z": 175.76,
+            "st": 5,
+            "style": "lab",
+            "h": 22.1
+          },
+          {
+            "id": 35,
+            "en": "International Conference Centre",
+            "zh": "国际会议中心",
+            "x": 24.73,
+            "z": -352.95,
+            "st": 3,
+            "style": "hall",
+            "h": 13.9
+          },
+          {
+            "id": 10,
+            "zh": "学生宿舍 10",
+            "en": "Student Residences 10",
+            "st": 6,
+            "style": "house",
+            "h": 21,
+            "x": 194.51,
+            "z": -276.26
+          },
+          {
+            "id": 11,
+            "zh": "学生宿舍 11",
+            "en": "Student Residences 11",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 321.76,
+            "z": -287.26
+          },
+          {
+            "id": 13,
+            "zh": "学生宿舍 13",
+            "en": "Student Residences 13",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 394.65,
+            "z": -280.76
+          },
+          {
+            "id": 14,
+            "zh": "学生宿舍 14",
+            "en": "Student Residences 14",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 381.63,
+            "z": -228.2
+          },
+          {
+            "id": 15,
+            "zh": "学生宿舍 15",
+            "en": "Student Residences 15",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 368.24,
+            "z": -175.64
+          },
+          {
+            "id": 16,
+            "zh": "学生宿舍 16",
+            "en": "Student Residences 16",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 257.3,
+            "z": -136.28
+          },
+          {
+            "id": 17,
+            "zh": "学生宿舍 17",
+            "en": "Student Residences 17",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 245.22,
+            "z": -88.99
+          },
+          {
+            "id": 18,
+            "zh": "学生宿舍 18",
+            "en": "Student Residences 18",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 232.14,
+            "z": -35.06
+          },
+          {
+            "id": 19,
+            "zh": "学生宿舍 19",
+            "en": "Student Residences 19",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 347.68,
+            "z": -117.7
+          },
+          {
+            "id": 20,
+            "zh": "学生宿舍 20",
+            "en": "Student Residences 20",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 336.99,
+            "z": -65.55
+          },
+          {
+            "id": 22,
+            "zh": "学生宿舍 22",
+            "en": "Student Residences 22",
+            "st": 6,
+            "style": "dorm",
+            "h": 21,
+            "x": 323.92,
+            "z": -12.54
+          }
+        ],
+        "buildings": [
+          {
+            "number": 1,
+            "style": "trent"
+          },
+          {
+            "number": 6,
+            "style": "library"
+          },
+          {
+            "number": 2,
+            "style": "lab"
+          },
+          {
+            "number": 21,
+            "style": "arena"
+          },
+          {
+            "number": 30,
+            "style": "lab"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 5,
+            "style": "brick"
+          },
+          {
+            "number": 3,
+            "style": "lab"
+          },
+          {
+            "number": 12,
+            "style": "dorm"
+          },
+          {
+            "number": 7,
+            "style": "hotel"
+          },
+          {
+            "number": 8,
+            "style": "hall"
+          },
+          {
+            "number": 19,
+            "style": "dorm"
+          },
+          {
+            "number": 25,
+            "style": "hall"
+          },
+          {
+            "number": 24,
+            "style": "lab"
+          },
+          {
+            "number": 28,
+            "style": "dorm"
+          },
+          {
+            "number": 23,
+            "style": "dorm"
+          },
+          {
+            "number": 16,
+            "style": "dorm"
+          },
+          {
+            "number": 15,
+            "style": "dorm"
+          },
+          {
+            "number": 0,
+            "style": "res"
+          },
+          {
+            "number": 14,
+            "style": "dorm"
+          },
+          {
+            "number": 13,
+            "style": "dorm"
+          },
+          {
+            "number": 11,
+            "style": "dorm"
+          },
+          {
+            "number": 17,
+            "style": "dorm"
+          },
+          {
+            "number": 18,
+            "style": "dorm"
+          },
+          {
+            "number": 20,
+            "style": "dorm"
+          },
+          {
+            "number": 22,
+            "style": "dorm"
+          },
+          {
+            "number": 4,
+            "style": "hall"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          },
+          {
+            "number": 26,
+            "style": "hall"
+          },
+          {
+            "number": 10,
+            "style": "house"
+          },
+          {
+            "number": 9,
+            "style": "house"
+          },
+          {
+            "number": 0,
+            "style": "svc"
+          },
+          {
+            "number": 29,
+            "style": "portico"
+          },
+          {
+            "number": 35,
+            "style": "hall"
+          }
+        ],
+        "clockFaces": [
+          {
+            "normal": [
+              -0.6804417581752966,
+              0,
+              -0.7328021654794091
+            ],
+            "position": [
+              -181.41310483408202,
+              29.8,
+              -278.5816633664112
+            ]
+          },
+          {
+            "normal": [
+              0.6804417581752967,
+              0,
+              0.732802165479409
+            ],
+            "position": [
+              -176.61599043894617,
+              29.8,
+              -273.41540809978136
+            ]
+          },
+          {
+            "normal": [
+              -0.7328021654794087,
+              0,
+              0.6804417581752968
+            ],
+            "position": [
+              -181.597675269829,
+              29.8,
+              -273.59997853552835
+            ]
+          },
+          {
+            "normal": [
+              0.732802165479409,
+              0,
+              -0.6804417581752967
+            ],
+            "position": [
+              -176.43142000319918,
+              29.8,
+              -278.3970929306642
+            ]
+          }
+        ],
+        "photoRefinement": {
+          "trentHeight": 14.4,
+          "ieb": true
+        },
+        "renderer": {
+          "frame": 60,
+          "calls": 4247,
+          "triangles": 463781,
+          "points": 0,
+          "lines": 410
+        },
+        "libraryColonnade": true
+      }
+    }
+  ],
+  "controls": {
+    "map": true,
+    "mapClosed": true,
+    "album": true,
+    "albumClosed": true
+  },
+  "errors": []
+}

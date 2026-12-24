@@ -1,0 +1,1 @@
+Terrain bounds=Center: (0.00, -1.70, 0.00), Extents: (366.25, 1.70, 399.10) enabled=True active=True shader=Shader Graphs/glTF-pbrMetallicRoughness

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宁诺校园模型 · 照片细化对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10191d;color:#ecf2ef;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1200px;margin:48px auto;padding:0 24px}h1{font-size:32px;margin:8px 0}p{color:#adbfbe;margin:8px 0 24px}
+.eyebrow{color:#72cab7;font-size:13px;letter-spacing:.12em}nav{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+button,a{font:inherit}button{border:1px solid #455c5e;background:#1c2c31;color:#d7e5e2;border-radius:8px;padding:9px 18px;cursor:pointer}
+button[aria-pressed=true]{background:#a3dbc8;color:#112b29;border-color:#a3dbc8}a{color:#8fd5bd}
+.comparison{position:relative;aspect-ratio:8/5;overflow:hidden;border:1px solid #435956;border-radius:12px;background:#17272b}
+.comparison img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.before{clip-path:inset(0 50% 0 0)}
+.line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:white;pointer-events:none}
+.label{position:absolute;top:16px;background:#102227df;color:#fff;padding:4px 12px;border-radius:5px}.old{left:16px}.new{right:16px}
+input{width:100%;accent-color:#a3dbc8;margin:20px 0 8px}.note{padding:18px 22px;background:#1b2b30;border-radius:10px;margin:18px 0}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.details div{background:#1b2b30;padding:20px;border-radius:10px}
+.details strong{display:block;color:#b0e5d2}.details p{margin:6px 0;font-size:14px}footer{margin:28px 0 50px;color:#9db1af;font-size:14px}
+</style>
+<main>
+<div class="eyebrow">UNNC · PHOTO REFINEMENT · 0.2.0</div>
+<h1>让模型更接近照片里的宁诺</h1>
+<p>同一机位查看修改前后。拖动滑块，左侧为修改前，右侧为修改后。</p>
+<nav aria-label="选择建筑">
+<button type="button" data-view="trent-lake" aria-pressed="true">钟楼 · 临湖侧</button>
+<button type="button" data-view="trent-park" aria-pressed="false">钟楼 · 教学区侧</button>
+<button type="button" data-view="ieb" aria-pressed="false">IEB · 国际创新创业大楼</button>
+</nav>
+<div class="comparison">
+<img id="after" src="after-trent-lake.png" alt="修改后的钟楼临湖侧">
+<img id="before" class="before" src="before-trent-lake.png" alt="修改前的钟楼临湖侧">
+<div class="line" id="line"></div><span class="label old">修改前</span><span class="label new">修改后</span>
+</div>
+<label for="slider">对照位置</label><input id="slider" type="range" min="0" max="100" value="50" aria-label="修改前后对照位置">
+<div class="note" id="description">区分临湖柱廊与教学区入口，调整三层窗格、钟塔比例、圆形钟面、石材分缝和屋顶细节。</div>
+<div class="details">
+<div><strong>钟楼</strong><p>临湖柱廊与三角山墙；教学区双侧方塔与门洞；四面圆钟与塔顶风向标。</p></div>
+<div><strong>IEB</strong><p>保留既有弧形轮廓，增加玻璃分格、竖向遮阳构件及立面绿化条带。</p></div>
+<div><strong>参考边界</strong><p>室内照片保留但本轮未使用。规划效果图与归属待核实的宿舍图未用于细化。</p></div>
+</div>
+<p><a href="../../Source/CampusWeb/index.html?auto=1&amp;lo=1&amp;aerial=-265,52,-350,-152,19,-259" target="_blank">打开细化后的校园网页预览</a> · <a href="../../README.md">查看 Unity 工程说明</a></p>
+<footer>照片用于外观估算；高度、门洞深度、幕墙分格及光伏排布尚未经测绘。34 块建筑轮廓与道路、水岸数据保持不变。对照图来自网页模型，Unity 截图另存于同目录。</footer>
+</main>
+<script>
+const before=document.getElementById('before'),after=document.getElementById('after');
+const line=document.getElementById('line'),slider=document.getElementById('slider');
+const descriptions={
+  'trent-lake':'调整主楼窗格与钟塔比例，重做临湖柱廊、三角山墙、圆形钟面和屋顶细节。',
+  'trent-park':'增加教学区一侧的双侧方塔与入口门洞，为漫游重建可通行的中央通道。深度仍为估算。',
+  'ieb':'按用户确认的 IEB 照片，细化玻璃幕墙、竖向构件、轻薄楼层线及立面绿化条带。'
+};
+slider.addEventListener('input',()=>{
+  before.style.clipPath=`inset(0 ${100-slider.value}% 0 0)`;
+  line.style.left=slider.value+'%';
+});
+document.querySelectorAll('button[data-view]').forEach(button=>button.addEventListener('click',()=>{
+  document.querySelectorAll('button[data-view]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  const view=button.dataset.view;
+  before.src=`before-${view}.png`;after.src=`after-${view}.png`;
+  before.alt='修改前的'+button.textContent;after.alt='修改后的'+button.textContent;
+  document.getElementById('description').textContent=descriptions[view];
+}));
+</script>
+</html>

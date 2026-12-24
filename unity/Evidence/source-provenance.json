@@ -1,0 +1,21 @@
+{
+  "source": "D:\\ProgramData\\work Buddy\\spaces\\2026_11_21_20-39-25\\unnc-one-day",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "e1ec66c48a713ca9da213bb767cc30dc303ac5b7269b0c94bfe778f2926d62b3",
+      "unchanged": true
+    },
+    {
+      "file": "src/game.template.html",
+      "sha256": "dd9c1f12c5f0af567fc2328ca14cf73a4013b7a437816ec1266efc35b235db91",
+      "unchanged": true
+    },
+    {
+      "file": "assets/world.json",
+      "sha256": "b13648e433eb7ba8d63db3440f33e738a53eb25fdca9485df380d4f02e2a3d7f",
+      "unchanged": true
+    }
+  ],
+  "lastVerified": "2026-12-17 19:55:46"
+}
